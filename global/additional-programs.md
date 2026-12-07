@@ -188,6 +188,48 @@ S1["Check funding stage and approved-partner or verification route."] --> S2["Ch
 
 </details>
 
+<a id="sitegoose-startups"></a>
+
+<details>
+<summary><strong>🔄 Rolling SiteGoose Startup Program</strong> — SiteGoose</summary>
+
+**Apply:** [https://sitegoose.com/startups](https://sitegoose.com/startups)  
+**Official source:** [https://sitegoose.com/startups](https://sitegoose.com/startups)  
+**Last verified:** 2026-12-07
+
+### Eligibility at a glance
+
+| Requirement | Officially stated detail |
+|---|---|
+| Company stage | Less than 3 years old; raised less than $5M, or nothing. |
+| Location / restrictions | Global; startups anywhere in the world can apply. |
+| Documents | Email from the company domain with company name, website, year founded and amount raised. |
+| Funding / revenue limits | Less than $5M raised; Pro covers up to 1M pageviews and events a month. |
+| Prerequisites | No prior paid SiteGoose plan (a free account is fine); one per company; no investor or accelerator referral needed. |
+
+### Benefits
+
+- SiteGoose Pro free for 12 months, worth up to $948.
+- Website analytics, page speed, security checks, a firewall, error tracking, uptime, SEO tools, heatmaps, session replays, forms and leads in one dashboard.
+- Up to 1M pageviews and events a month; the SEO add-on and credit packs are not included.
+
+### How to apply
+
+1. Check the age, funding and new-customer rules.
+2. Email info@sitegoose.com from the company address with name, website, year founded and amount raised.
+3. Receive a code if approved, within a few working days.
+4. Create an account, choose Pro on the pricing page and enter the code.
+5. Pro runs free for 12 months, then renews at the normal price unless cancelled.
+
+```mermaid
+flowchart LR
+S1["Check the age, funding and new-customer rules."] --> S2["Email info@sitegoose.com from the company address."] --> S3["Receive a code if approved."] --> S4["Choose Pro and enter the code."] --> S5["Pro runs free for 12 months."]
+```
+
+**Estimated timeline:** SiteGoose says it replies within a few working days.
+
+</details>
+
 <a id="startup-sg-founder"></a>
 
 <details>
