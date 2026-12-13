@@ -1,6 +1,6 @@
 # Accelerators & ecosystem
 
-Programs in this category: **6**. Last catalog refresh: **2026-10-14**.
+Programs in this category: **7**. Latest entry checked **2026-12-13**.
 
 > Coupon status is separate from program status. “No public code verified” means no provider-published code was found; it does not mean the program has no benefit.
 
@@ -12,6 +12,7 @@ Programs in this category: **6**. Last catalog refresh: **2026-10-14**.
 | [Huawei Cloud Startup Program](../china/cloud-and-ai.md#huawei-cloud-startup) | Huawei Cloud | China | Credits / accelerator | $5,000 minimum voucher; possible application up to $150,000 | Enterprise established less than 5 years; not listed; no more than 50% of shares held by a listed company; enterprise real-name verification. | 🔄 Rolling | No public code verified | `Not published` | [Official](<https://startup.huaweicloud.com/intl/en-us/index.html>) | 2026-10-12 |
 | [Ukrainian Startup Fund — ecosystem programs](../ukraine/grants-and-ecosystem.md#usf-ecosystem) | Ukrainian Startup Fund | Ukraine | Grant / accelerator / ecosystem support | Startup EDGE, AI & Blockchain Sandbox, schools, missions, and other programs | Varies by program; each linked program page has its own rules, sectors, and call status. | 🔄 Rolling | No public code verified | `Not published` | [Official](<https://usf.com.ua/en/>) | 2026-10-12 |
 | [Start-Up Chile — Build / Ignite / Growth](../global/additional-programs.md#startup-chile) | CORFO / Start-Up Chile | Chile / Global founders | Accelerator / grant | Equity-free funding, coworking, mentorship, discounts, and network | Technology-based, innovative, scalable, high-impact businesses; program-specific stage criteria apply. The official application page currently says applications open soon. | ⏳ Opens soon | No public code verified | `Not published` | [Official](<https://startupchile.org/en/apply/>) | 2026-10-12 |
+| [Creditable Builder Program](../global/accelerators.md#creditable-builder-program) | Creditable | Global | In-kind equity partnership | Funded $200/month AI plan, private builder network and help with eligible credits | Worldwide, any stage. Selected builders sign a separate 7% equity agreement to participate. | 🔄 Rolling | No public code verified | `Not published` | [Official](<https://creditable.vc/apply>) | 2026-12-13 |
 
 ## Coupon interpretation
 

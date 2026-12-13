@@ -729,6 +729,25 @@ export const programs: Program[] = [
     "primaryCategory": "Cloud & infrastructure credits",
     "categorySource": "global/resourify-verified.md",
     "officialSource": true
+  },
+  {
+    "id": "creditable-builder-program",
+    "name": "Creditable Builder Program",
+    "provider": "Creditable",
+    "region": "Global",
+    "type": "In-kind equity partnership",
+    "short": "Funded $200/month AI plan, private builder network and help with eligible credits",
+    "eligibility": "Worldwide, any stage. Selected builders sign a separate 7% equity agreement to participate.",
+    "benefits": "Funded $200/month AI plan for selected builders under the agreement. | Access to a private builder network. | Help applying for provider credits. Each provider sets eligibility and decides awards.",
+    "steps": "Review the proposed 7% equity terms. | Prepare a working title and short project description. A deck is optional. | Enter your name and email, grant permission for review and contact, and submit for free. | Keep the receipt and respond to any review questions. | If selected, review the separate agreement and decide whether to sign.",
+    "deadline": "🔄 Rolling — no fixed deadline published",
+    "status": "🔄 Rolling",
+    "statusKey": "rolling",
+    "link": "https://creditable.vc/apply",
+    "lastVerified": "2026-12-13",
+    "primaryCategory": "Accelerators & ecosystem",
+    "categorySource": "global/accelerators.md",
+    "officialSource": true
   }
 ];
 

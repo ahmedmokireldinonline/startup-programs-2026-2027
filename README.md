@@ -10,7 +10,7 @@ Run the interface locally with `pnpm install && pnpm dev:static`, then open `htt
 
 > **Paid consultation and resources:** Subscribe to the [WhatsApp channel](https://whatsapp.com/channel/0029VbDooCVB4hdLbJFCgW0L) for consultation access and selected paid resources based on this directory.
 
-> **Active program count: 38.** Research snapshot: **2026-10-14**. The archive contains entries that are not counted because their official source is not sufficient to verify an open application.
+> **Active program count: 39.** Latest entry checked **2026-12-13**. See each row for its verification date. The archive contains entries that are not counted because their official source is not sufficient to verify an open application.
 
 ## Quick navigation
 
@@ -80,6 +80,7 @@ The table below contains the application/source link for **every active entry**.
 | [Airtable for Startups](global/resourify-verified.md#airtable-for-startups) | Airtable | Global | Startup credits | $500 workspace credit | Airtable account, workspace ID, work email, company details | 🔄 Rolling — 3–5 day review | [Apply](https://www.airtable.com/startups) | 2026-10-14 |
 | [Deepgram for Startups](global/resourify-verified.md#deepgram-for-startups) | Deepgram | Global | Startup credits | Up to $100,000 for 12 months | AI builder or early-stage startup; production or launch within 6 months | 🔄 Rolling — typically one-week response | [Apply](https://deepgram.com/startup-program) | 2026-10-14 |
 | [Vultr Promotional Credits](global/resourify-verified.md#vultr-promotional-credits) | Vultr | Global | Cloud promotional credits | $100 match or $200/$250/$300 codes | New customers; selected products; offers cannot be combined | 🔄 Official coupon page live | [Codes](https://www.vultr.com/coupons/) | 2026-10-14 |
+| [Creditable Builder Program](global/accelerators.md#creditable-builder-program) | Creditable | Global | In-kind equity partnership | Funded $200/month AI plan, private builder network and help with eligible credits | Worldwide, any stage. Selected builders sign a separate 7% equity agreement to participate. | 🔄 Rolling — no fixed deadline published | [Apply](https://creditable.vc/apply) | 2026-12-13 |
 
 ## Quick wins
 
