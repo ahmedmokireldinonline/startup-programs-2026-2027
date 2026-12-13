@@ -1,6 +1,6 @@
 # Coupon & Code Registry
 
-Last verified: **2026-10-14**
+Most recent check: **2026-12-13**. See each entry for its verification date.
 
 This registry answers whether a provider-published coupon or code was found. A missing code is not proof that no private partner code exists.
 
@@ -44,3 +44,4 @@ This registry answers whether a provider-published coupon or code was found. A m
 | Airtable for Startups / Airtable | No public code verified | `Not published` | [Source](https://www.airtable.com/startups) | 2026-10-14 | Official startup form; no public coupon code. |
 | Deepgram for Startups / Deepgram | No public code verified | `Not published` | [Source](https://deepgram.com/startup-program) | 2026-10-14 | Application and Project ID required; no public coupon code. |
 | Vultr Promotional Credits / Vultr | Official code available | `VULTRMATCH; FLYTWOHUNDRED; FLY300VULTR; 250VULTRFLY` | [Source](https://www.vultr.com/coupons/) | 2026-10-14 | Codes published on Vultr coupon page; new customers and selected products. |
+| Creditable Builder Program / Creditable | No public code verified | `Not published` | [Source](https://creditable.vc/perks) | 2026-12-13 | No public coupon is listed. Startup credits depend on provider approval. |
